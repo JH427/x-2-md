@@ -1,0 +1,29 @@
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Dependency/build artifacts if tooling is added later
+node_modules/
+dist/
+build/
+coverage/
+*.zip
+*.crx
+
+# Extension package outputs
+web-ext-artifacts/
